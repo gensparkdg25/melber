@@ -51,7 +51,7 @@ import ScaryRoom2 from '../assets/3D MODEL OR DESIGN/scaryroom2.jpg';
 //3D ANIMATIONS
 import K5INTRO from '../assets/3D ANIMATION/K5INTRO.mp4';
 
-import EXTENT from '../assets/3D ANIMATION/EXTENT VIDEO.mp4';
+import EXTEND from '../assets/3D ANIMATION/EXTENT VIDEO.mp4';
 
 
 //Import Videos
@@ -124,9 +124,9 @@ const logos = [
      },
     
      {
-      title: "Extent",
-      description: "An animation demonstrating the Extent concept",
-      file: EXTENT
+      title: "Extend ",
+      description: "An animation demonstrating the Extend food suppliment for Men",
+      file: EXTEND
      }
   ];
 
@@ -154,12 +154,13 @@ const logos = [
  const [selectedImage, setSelectedImage] = useState(null);
 
   const ilustrations = [
-    { src: vincep1, big: true },
-    { src: ClasSuspend },
-    { src: WorldsTeacher },
+   
+    { src: ClasSuspend , big: true },
+    { src: vincep1 },
     { src: vincep2 },
     { src: deathp1 },
-    { src: deathp2, wide: true },
+    { src: deathp2},
+    { src: WorldsTeacher, big: true },
   ];
 
   return (
@@ -276,7 +277,7 @@ const logos = [
 
 
 </div>
-
+{/* comics end */}
 
  <div className="p-4 sm:p-8 max-w-7xl mx-auto">
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -425,24 +426,22 @@ const logos = [
 </div>
 
 {/* Vids Editing Director */}
-<div className="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-40 w-full p-6 bg-black bg-gradient-to-b from-black to-gray-900 text-white">
-  <div className="card p-4 rounded-lg shadow-lg">
+<div className="relative grid grid-cols-1 sm:grid-cols-2 gap-8 mt-40 w-full p-6 bg-black bg-gradient-to-b from-black to-gray-900 text-white place-items-center">
+  <div className="card p-4 rounded-lg shadow-lg w-full sm:w-auto">
     <video src={DerictingVid} controls className="w-full rounded" />
-    <div className="vidtitle mt-2 text-lg">
+    <div className="vidtitle mt-2 text-lg text-center">
       <span className="font-semibold">Title:</span> Directing Video
     </div>
   </div>
 
-  <div className="card p-4 rounded-lg shadow-lg">
+  <div className="card p-4 rounded-lg shadow-lg w-full sm:w-auto">
     <video src={Gotchmarketing} controls className="w-full rounded" />
-    <div className="vidtitle mt-2 text-lg">
+    <div className="vidtitle mt-2 text-lg text-center">
       <span className="font-semibold">Title:</span> Gotcha Advertisement
     </div>
   </div>
-
-
-  
 </div>
+
 
 <div className="relative">
   <div className='text-center text-["18px"] mt-10 mb-10'><span className='mel-tertiary'>*</span><a target="_blank" href="https://emelioxcrunch5.artstation.com/">Viewmore</a><span className='mel-tertiary'>*</span></div>
