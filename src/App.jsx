@@ -12,7 +12,7 @@ import ScrollToTop from './components/ScrolltoTop'
 
 export default function App() {
   return (
-      <Router basename="/melbernard-portfolio">
+      <Router basename="/melber">
 
       <ScrollToTop />
       
