@@ -50,14 +50,14 @@ import ScaryRoom2 from '../assets/3D MODEL OR DESIGN/scaryroom2.jpg';
     
 //3D ANIMATIONS
 import K5INTRO from '../assets/3D ANIMATION/K5INTRO.mp4';
-import D3VIRUS from '../assets/3D ANIMATION/D3BIO VIRUS.mp4';
+
 import EXTENT from '../assets/3D ANIMATION/EXTENT VIDEO.mp4';
 
 
 //Import Videos
 import DerictingVid from '../assets/Directing/Directing.mp4';
 import Gotchmarketing from '../assets/Directing/Gotcha.mp4';
-import Netadds from '../assets/Directing/Netflixadds.mp4';
+
 
 
 
@@ -122,11 +122,7 @@ const logos = [
       description: "A short intro animation for K5",
       file: K5INTRO
      },
-     {
-      title: "D3 Virus",
-      description: "A 3D animation showcasing the D3BIO Anti virus",
-      file: D3VIRUS
-     },
+    
      {
       title: "Extent",
       description: "An animation demonstrating the Extent concept",
@@ -444,12 +440,6 @@ const logos = [
     </div>
   </div>
 
-  <div className="card p-4 rounded-lg shadow-lg">
-    <video src={Netadds} controls className="w-full rounded" />
-    <div className="vidtitle mt-2 text-lg">
-      <span className="font-semibold">Title:</span> Netflix Ads Parody
-    </div>
-  </div>
 
   
 </div>
