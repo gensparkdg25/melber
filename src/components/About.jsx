@@ -74,7 +74,7 @@ export default function About() {
 
   <div className="school text-center">
     <img className="mx-auto mb-4 w-32 h-auto" src={k5logo} alt="K5 Company" />
-    <p className="ibm text-[18px]">K5 Company</p>
+    <p className="ibm text-[18px]">K5 News FM</p>
     <p className="ibm text-[12px]">Animator and Video Editor</p>
   </div>
 </div>
